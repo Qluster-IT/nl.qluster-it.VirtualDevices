@@ -358,5 +358,20 @@
     "ru": "Рекомендуемые возможности и больше значков для каждого класса устройств.\nИзменяйте устройства через «Восстановить», включая параметры возможностей и редактируемые значки.\nДополнительные настройки Homey Energy для батарей, автомобилей, зарядных устройств и счётчиков.\nСнимки камер, поддерживаемое видео в реальном времени и обложки альбомов для колонок.\nКарточки Flow для чисел, значений да/нет, текста и вариантов.\n???????? ????????? ??? ?????????? ? ??????????????.",
     "ko": "각 기기 클래스에 추천 기능과 더 많은 아이콘이 추가되었습니다.\n복구에서 기능 옵션과 수정 가능한 아이콘을 포함해 기기를 편집할 수 있습니다.\n배터리, 자동차, 충전기 및 계량기를 위한 선택적 Homey Energy 설정이 추가되었습니다.\n카메라 스냅샷, 지원되는 실시간 영상 및 스피커 앨범 아트를 사용할 수 있습니다.\n숫자, 예/아니요, 텍스트 및 선택값용 Flow 카드.\n??? ? ?? ??? ???????.",
     "ar": "إمكانات مقترحة ومزيد من الأيقونات لكل فئة جهاز.\nتعديل الأجهزة عبر الإصلاح، بما في ذلك خيارات الإمكانات والأيقونات القابلة للتعديل.\nإعدادات Homey Energy اختيارية للبطاريات والسيارات والشواحن والعدادات.\nصور الكاميرا والفيديو المباشر المدعوم وأغلفة الألبومات لمكبرات الصوت.\nبطاقات Flow للقيم الرقمية ونعم/لا والنص والخيارات.\n????? ?????? ????? ???????? ????????."
+  },
+  "2.0.2": {
+    "en": "Fixed icons not appearing when creating a Mode.",
+    "nl": "Opgelost dat pictogrammen niet werden weergegeven bij het maken van een Mode.",
+    "da": "Rettede ikoner, der ikke blev vist ved oprettelse af en tilstand.",
+    "de": "Behoben, dass Symbole beim Erstellen eines Modus nicht angezeigt wurden.",
+    "es": "Se corrigió la falta de iconos al crear un modo.",
+    "fr": "Correction des icônes invisibles lors de la création d'un mode.",
+    "it": "Risolta la mancata visualizzazione delle icone durante la creazione di una modalità.",
+    "no": "Rettet at ikoner ikke ble vist når en modus ble opprettet.",
+    "sv": "Åtgärdade ikoner som inte visades när ett läge skapades.",
+    "pl": "Naprawiono brak ikon podczas tworzenia trybu.",
+    "ru": "Исправлено отсутствие значков при создании режима.",
+    "ko": "모드를 만들 때 아이콘이 표시되지 않던 문제를 수정했습니다.",
+    "ar": "تم إصلاح عدم ظهور الأيقونات عند إنشاء وضع."
   }
 }

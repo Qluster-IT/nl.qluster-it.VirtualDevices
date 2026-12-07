@@ -69,6 +69,7 @@ for (const driver of ['virtual_switch', 'mode']) test(`${driver} pairing waits f
 test('pairing and repair icons have a non-percentage height under Homey button styling', () => {
   for (const [file, selector] of [
     ['drivers/virtual_switch/pair/icon.html', '.vd-icon'],
+    ['drivers/mode/pair/icon.html', '.vd-icon'],
     ['drivers/virtual_switch/repair/repair.html', '.repair-icon span'],
   ]) {
     const html = fs.readFileSync(file, 'utf8');

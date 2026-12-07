@@ -39,6 +39,9 @@ Flow cards can set numeric, yes/no, text and choice capabilities using inputs fo
 
 ## Changelog
 
+### 2.0.2
+* Fixed icons not appearing when creating a Mode.
+
 ### 2.0.1
 * Recommended capabilities and more icons for every device class.
 * Edit devices with Repair, including capability options and editable icons.
